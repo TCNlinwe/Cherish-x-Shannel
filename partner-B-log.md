@@ -1,0 +1,2 @@
+Partner B-Individaul Work Log
+I cloned the Github repository and participated in the collaborative project with Partner A. I created a feature branch and worked on developing a second page. I also participated in resolving the merge conflict and updating the main branch. It helped me understand git branching and collaboration.
