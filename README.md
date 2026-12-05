@@ -5,11 +5,11 @@ This is a collaborative HTML project created by two partners to practise Git and
 
 ## Contributors
 
-1. **Partner A:** Bessem
-   - GitHub Username: [Partner A's username]
+1. **Partner A: Tata cherish
+   - GitHub Username: TCNlinwe
 
-2. **Partner B:** Tata Cherish
-   - GitHub Username: [Partner B's username]
+2. **Partner B: Shannel  Messa
+   - GitHub Username: bluelili237
 
 ## Project Files
 - `index.html` – Main page of the project.
